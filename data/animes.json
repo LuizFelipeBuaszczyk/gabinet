@@ -30,7 +30,7 @@
       "watched": 13
     },
     "review": "Serial Experiments Lain é uma obra que não deve ser assistida como um anime comum, você deve assistir e prestar atenção nos detalhes das cenas e nos diálogos entre os personagens. Este é mais um daqueles animes que fazem você ficar refletindo na vida após terminar.\nSerial Experiments Lain te faz questionar sobre problemas que existem atualmente com a nossa sociedade em relação aos meios digitais, um dos pontos que o anime nos faz refletir é a ideia das 'duas caras' onde você é uma pessoa na internet e na vida real você é outra (completamente diferente).\nNo fim do anime ainda é levantada uma questão filosófica com a frase 'Quem não é lembrado, nunca existiu.'. Por mais que o sentido literal da frase não faça sentido cientificamente, ela me fez questionar sobre a nossa existência e o que fazemos para nos lembrarmos dos que já foram.\nA história do anime é bem 'viajada', utiliza bastante teorias da conspiração da época em que foi feito e todo o anime é explicado no último episódio, mas eu acho que o ponto central da obra não está na história.",
-    "rating": 8.7
+    "rating": 8.6
   },
   {
     "slug": "eighty-six",
@@ -86,5 +86,27 @@
     },
     "review": "Death Note foi o primeiro anime que eu gostei a história embora seja apenas dois doidos tentando adivinhar o que o outro vai fazer, mas é muito bom. Se refletir um pouco você percebe que o anime tem uma crítica relacionada ao poder. Basicamente  ele mostra na prática aquele ditado popular: 'de poder para alguém e descubra quem ela realmente é.'. ",
     "rating": 9.0
+  },
+  {
+    "slug": "jujutsu-kaisen",
+    "title": "Jujutsu Kaisen",
+    "image": "data/images/animes/jujutsu_kaisen.webp",
+    "episodes": {
+      "total": 59,
+      "watched": 59
+    },
+    "review": "Jujutsu Kaisen é um anime padrão, tem bastante cenas de lutas muito boas, não tem muito aprofundamento de personagem e a história em um contexto geral é bem fraquinha, é um bom anime se você está querendo apenas passar o tempo.\n\n ",
+    "rating": 8.0
+  },
+  {
+    "slug": "demon-slayer",
+    "title": "Demon Slayer",
+    "image": "data/images/animes/demon_slayer.webp",
+    "episodes": {
+      "total": 63,
+      "watched": 55
+    },
+    "review": "Demon Slayer foi o primeiro anime que assisti em minha vida, e de fato ele foi o que eu considerava um anime, história triste, treino, superação, batalhas, algumas cenas muito isuportáveis e cenas de luta impactante. A animação é muito boa, embora quando eu assisti eu não tinha critério de comparação. \n\n ",
+    "rating": 7.5
   }
 ]
