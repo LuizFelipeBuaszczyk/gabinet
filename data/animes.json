@@ -84,7 +84,7 @@
       "total": 37,
       "watched": 37
     },
-    "review": "Death Note foi o primeiro anime que eu gostei a história embora seja apenas dois doidos tentando adivinhar o que o outro vai fazer, mas é muito bom. Se refletir um pouco você percebe que o anime tem uma crítica relacionada ao poder. Basicamente  ele mostra na prática aquele ditado popular: 'de poder para alguém e descubra quem ela realmente é.'. ",
+    "review": "Death Note foi o primeiro anime que eu gostei. Embora a história de forma geral seja apenas sobre dois doidos tentando adivinhar o que o outro vai fazer, ela realmente te prende, pois, nunca se sabe o que realmente vai acontecer. Se refletir um pouco, você percebe que o anime tem uma crítica relacionada ao poder, basicamente, ele mostra na prática aquele ditado popular: 'de poder para alguém e descubra quem ela realmente é.'. ",
     "rating": 9.0
   },
   {
@@ -108,5 +108,29 @@
     },
     "review": "Demon Slayer foi o primeiro anime que assisti em minha vida, e de fato ele foi o que eu considerava um anime, história triste, treino, superação, batalhas, algumas cenas muito isuportáveis e cenas de luta impactante. A animação é muito boa, embora quando eu assisti eu não tinha critério de comparação. \n\n ",
     "rating": 7.5
+  },
+  {
+    "slug": "dan-da-dan",
+    "title": "Dan da Dan",
+    "image": "data/images/animes/dan_da_dan.webp",
+    "episodes": {
+      "total": 24,
+      "watched": 24
+    },
+    "review": "Dan da Dan é um anime com excelentes cenas cômicas e bons personagens, porém, a história do anime não é algo aprofundado, acredito que isso é uma opção da obra, já que a lore principal é literalmente a recuperação das bolas do Okarun.\n\nNão é uma obra de arte, mas com certeza é um anime que pode te entreter bastante, principalmente se tiver assistindo algo razoavelmente chato.",
+    "rating": 8.0
+  },
+  {
+    "slug": "chainsaw-man",
+    "title": "Chainsaw Man",
+    "image": "data/images/animes/chainsaw_man.webp",
+    "episodes": {
+      "total": 12,
+      "watched": 12
+    },
+    "review": "Sinceramente, tirando as cenas de carnificina que são bem impactantes, o anime é bem mediano. O alívio cômico do anime é bem estranho e tem cenas que definitivamente você não pode assistir comendo.\n\nConfesso que eu assistir só pela recomendação de assistir o filme relacionado.",
+    "rating": 6.0 
   }
+
+
 ]
