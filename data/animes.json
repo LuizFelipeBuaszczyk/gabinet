@@ -130,7 +130,17 @@
     },
     "review": "Sinceramente, tirando as cenas de carnificina que são bem impactantes, o anime é bem mediano. O alívio cômico do anime é bem estranho e tem cenas que definitivamente você não pode assistir comendo.\n\nConfesso que eu assistir só pela recomendação de assistir o filme relacionado.",
     "rating": 6.0 
+  },
+  {
+    "slug": "violet-evergarden",
+    "title": "Violet Evergarden",
+    "image": "data/images/animes/violet_evergarden.webp",
+    "episodes": {
+      "total": 13,
+      "watched": 13
+    },
+    "review": "É um anime de romance, contudo ele não se restringe apenas ao romance.\n\nA obra mostra a tragetória da Violet Evergarden (personagem principal) na sua saga com o objetivo de entender o significado da frase: 'eu te amo'. Ele te um ritmo lento, não tem muitas cenas de ação e muita gente não vai gostar por causa disso. O anime retrata bem como era as cidades, empregos e pessoas antes de grandes invenções como o telefone.\n\nA evolução do personagem da Violet é confortável de se ver.",
+    "rating": 8.5 
   }
-
 
 ]
