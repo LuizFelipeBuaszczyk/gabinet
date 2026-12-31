@@ -45,7 +45,7 @@
       "read": 210
     },
     "review": "O livro tem o objetivo de mostrar a importância das *soft skills*, que são denominadas pela autora como 'Power Skills'. Cada capítulo apresenta uma habilidade, fala sobre ela, conta alguma história da autora relacionada àquela habilidade e apresenta maneiras de evoluir a *skill* apresentada.\n\nA primeira Power Skill apresentada foi a **disciplina**, descrita como a 'mãe de todas as habilidades'. Mas por quê? Essa é a habilidade mais importante, pois é por meio dela que é possível atingir a máxima potência de todas as outras habilidades e de qualquer outra coisa na vida.\n\nA segunda Power Skill apresentada foi o **foco**. Essa habilidade foi discutida e apresentada como um apoio à disciplina, utilizando a seguinte afirmação como base do argumento: 'Menos é mais'. Se você tentar fazer muitas coisas ao mesmo tempo ou tiver diferentes objetivos para realizar em pouco tempo, não conseguirá cumprir seus objetivos com excelência.\n\nA terceira Power Skill é a **comunicação**, que é extremamente importante, pois não adianta você ser excelente nas habilidades técnicas se não souber como apresentar e comunicar o impacto das atividades que desenvolve. Essa habilidade é subdividida em comunicação verbal, não verbal, escrita e visual. Todas essas formas de comunicação se complementam, dependendo do tipo de informação que você gostaria de transmitir ao outro indivíduo. Não basta apenas falar com um tom firme, é necessário gesticular bem, apresentar slides com imagens que façam sentido e facilitem a compreensão e, claro, escrever de maneira simplificada, sem deixar dúvidas sobre o assunto.\n\nA quarta habilidade é a **colaboração**. Neste capítulo, foi apresentada a diferença entre colaboração e cooperação, sendo afirmado que, na colaboração, os dois indivíduos que estão se ajudando têm um objetivo em comum, enquanto, na cooperação, não necessariamente os dois indivíduos têm o mesmo objetivo ou a mesma determinação para finalizar determinada atividade.\n\nA quinta habilidade é a **garra**. No capítulo, foi apresentado e bem argumentado que ela é um dos pilares da disciplina, pois, para conseguir finalizar suas atividades de longa ou média duração, é necessário ter garra para não desistir no meio do caminho.\n\nA sexta habilidade é a **mentalidade de crescimento**. No capítulo, foi discutida a diferença entre a *fixed mentality* e a *growth mentality*, explicando como cada uma dessas mentalidades age em situações parecidas. Após diversos exemplos e argumentos, é demonstrado que a mentalidade de crescimento faz você se tornar uma pessoa melhor a cada dia, saindo da zona de conforto e buscando expandir seus horizontes.\n\nA sétima habilidade é o **pensamento crítico**. Essa habilidade é muito complicada, pois é nela que devemos argumentar sobre nossas ideias e, muitas vezes, ficar do outro lado da mesa, contra a parede, para defender e argumentar sobre os princípios em que acreditamos.\n\nA oitava e última habilidade é a **empatia**. Sem essa habilidade, não é possível ser uma pessoa confiável ou facilmente relacionável, pois é necessário, ao menos, entender o lado ou o sentimento de uma pessoa em cada situação.",
-    "rating": 8
+    "rating": 6
   },
   {
     "slug": "segredos-mente-milionaria",
@@ -57,7 +57,7 @@
       "read": 176
     },
     "review": "O livro tenta desmistificar o segredo de uma mente milionária. Ele explica, no começo, que, para se tornar um milionário, você precisa ter um 'interior' milionário para poder colher os frutos que seriam o 'exterior'. Ele argumenta que, para uma pessoa se tornar milionária, necessariamente segue o seguinte fluxo: `pensamento → sentimentos → ações = resultado`. Então, necessariamente, para ter bons resultados, é necessário ter bons pensamentos primeiro de tudo, depois sentimentos e, por fim, ações.\nO autor argumenta que você precisa realizar um 'reset' interior. Dessa forma, o fluxo será renovado e, consequentemente, se tornará possível sair do condicionamento que a sua infância lhe proporcionou e, no fim, conquistar resultados excelentes. O autor apresenta 17 arquivos da mente milionária, nos quais todos eles não têm dicas de como ganhar dinheiro ou felicidade. Os arquivos remetem a um estilo de vida milionário, e o autor sempre o conduz a questionar se a sua vida está sendo realmente moldada por você ou se você está apenas condicionado a agir de determinado modo.\nO livro traz uma ideia de que é você por você: **ninguém vai te fazer milionário**. O autor também argumenta que pessoas de mentalidade pobre tendem a odiar os ricos, não por inveja, mas porque são condicionadas a isso. Porém, o dinheiro apenas fará você ser mais do que você já é, ou seja, se você for uma pessoa bondosa, será muito mais bondosa.\nPara ser um milionário, você não pode ostentar e se amostrar, precisa perder esses hábitos ou, ao menos, diminuí-los. Por fim, a felicidade está na liberdade financeira, na opção de poder ajudar quem você quiser e de ter opções para escolher.",
-    "rating": 7
+    "rating": 6
   },
   {
     "slug": "revolucao-dos-bichos",
@@ -70,5 +70,17 @@
     },
     "review": "Cuidado com os porcos!\n\nRevolução dos bichos é definitivamente uma obra que todo mundo deveria ler, a leitura é demasiadamente simples e a mensagem que passa atráves da história é facilmente associada aos fatos reais (caso você tenha um breve conhecimento)\n\nO livro contém a história da 'Revolução dos Bichos' que são aproximadamente 120 páginas e os prefácios que o autor escreveu a muito tempo atrás. Nesses prefácios é mencionado a censura que o livro sofreu em alguns países.\n\nA principal crítica do livro é em questão ao totalitarismo e como uma revolução que deveria ser algo positivo para os bichos se transforma em um mundo pior que antes. A ideia é remover aquela ilusão que muitas pessoas tem sobre algumas ideologias e pessoas.",
     "rating": 10
+  },
+  {
+    "slug": "depois-de-auschwitz",
+    "title": "Depois de Auscgwitz",
+    "image": "data/images/books/depois_de_auschwitz.webp",
+    "author": "Eva Schloss",
+    "pages": {
+      "total": 304,
+      "read": 304
+    },
+    "review": "O livro conta a história da autora referentes aos eventos ocorridos no período da segunda guerra mundial, especialmente referente ao campo de concentração de Auschwitz.\n\nPorém, a ideia da obra não é apenas mostrar a vida no campo, mas sim ela conta o começo de tudo. A história conta como era a vida antes e como aos poucos o nazismo foi deixando a discriminação com as minorias se tornar algo normal.\n\nAcredito que o principal ponto da obra é o pós-guerra, no qual, é mostrado como a autora e seus conhecidos lidaram com a vida após esse período desumano.",
+    "rating": 7.5
   }
 ]
